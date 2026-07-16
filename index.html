@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <title>Bookmark</title>
+
+  <link
+    href="./node_modules/bootstrap/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+  <div class="container py-5">
+
+    <h1 class="text-center mb-4">
+      Bookmark Website
+    </h1>
+
+    <form id="bookMarkForm" name="bookMarkForm">
+
+      <div class="mb-3">
+
+        <label for="url" class="form-label">
+          URL
+        </label>
+
+        <input
+          type="text"
+          name="url"
+          id="url"
+          class="form-control"
+        >
+
+      </div>
+
+      <div class="mb-3">
+
+        <label for="siteName" class="form-label">
+          Site Name
+        </label>
+
+        <input
+          type="text"
+          name="name"
+          id="siteName"
+          class="form-control"
+        >
+
+      </div>
+
+      <div class="mb-3">
+
+        <label for="email" class="form-label">
+          Email
+        </label>
+
+        <input
+          type="email"
+          name="email"
+          id="email"
+          class="form-control"
+        >
+
+      </div>
+
+      <div class="mb-3">
+
+        <label for="password" class="form-label">
+          Password
+        </label>
+
+        <input
+          type="password"
+          name="password"
+          id="password"
+          class="form-control"
+        >
+
+      </div>
+
+      <button type="submit" class="btn btn-primary mb-4">
+        Add
+      </button>
+
+    </form>
+
+    <table class="table table-bordered table-striped">
+
+      <thead>
+
+        <tr>
+          <th>Index</th>
+          <th>URL</th>
+          <th>Site Name</th>
+          <th>Action</th>
+        </tr>
+
+      </thead>
+
+      <tbody class="data"></tbody>
+
+    </table>
+
+  </div>
+
+  <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="./node_modules/sweetalert2/dist/sweetalert2.all.min.js"></script>
+
+  <script src="./node_modules/just-validate/dist/just-validate.production.min.js"></script>
+
+  <script src="./main.js"></script>
+
+</body>
+
+</html>

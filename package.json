@@ -1,0 +1,20 @@
+{
+  "name": "bookmark",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^3.4.1",
+    "just-validate": "^4.3.0",
+    "sweetalert2": "^11.26.25"
+  },
+  "devDependencies": {
+    "eslint": "^10.7.0"
+  },
+  "description": ""
+}
